@@ -1,0 +1,580 @@
+@import url('https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Orbitron:wght@400;700&display=swap');
+
+.root {
+  background-color: #0A3D0A;
+  color: #00FF00;
+  font-family: 'Share Tech Mono', 'Orbitron', monospace;
+  min-height: 100vh;
+  position: relative;
+  overflow-x: hidden;
+}
+
+.circuitBg {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: 
+    #0A3D0A;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.circuitBg::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: 
+    linear-gradient(#00FF00 1px, transparent 1px),
+    linear-gradient(90deg, #00FF00 1px, transparent 1px);
+  background-size: 50px 50px;
+  opacity: 0.08;
+  animation: circuitPulse 4s ease-in-out infinite;
+}
+
+.circuitBg::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: 
+    radial-gradient(circle at 20% 80%, rgba(0, 255, 0, 0.1) 0%, transparent 30%),
+    radial-gradient(circle at 80% 20%, rgba(255, 215, 0, 0.1) 0%, transparent 30%);
+}
+
+@keyframes circuitPulse {
+  0%, 100% { opacity: 0.08; }
+  50% { opacity: 0.15; }
+}
+
+.root > * {
+  position: relative;
+  z-index: 1;
+}
+
+.hero {
+  padding: 80px 40px;
+  text-align: center;
+  border-bottom: 3px solid #00FF00;
+  position: relative;
+}
+
+.hero::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 80%;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, #00FF00, transparent);
+}
+
+.heroContent {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.componentBox {
+  width: 60px;
+  height: 60px;
+  border: 2px solid #FFD700;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 20px;
+  position: relative;
+}
+
+.componentBox::before,
+.componentBox::after {
+  content: '';
+  position: absolute;
+  width: 10px;
+  height: 2px;
+  background: #FFD700;
+}
+
+.componentBox::before {
+  top: -5px;
+  left: -2px;
+}
+
+.componentLabel {
+  font-size: 0.6rem;
+  color: #FFD700;
+}
+
+.cpuPins {
+  position: absolute;
+  bottom: -15px;
+  width: 100%;
+  display: flex;
+  justify-content: space-around;
+}
+
+.cpuPins::before,
+.cpuPins::after {
+  content: '';
+  width: 4px;
+  height: 8px;
+  background: #FFD700;
+}
+
+.name {
+  font-family: 'Orbitron', sans-serif;
+  font-size: 3rem;
+  font-weight: 700;
+  margin: 15px 0;
+  text-transform: uppercase;
+  letter-spacing: 4px;
+  text-shadow: 0 0 20px rgba(0, 255, 0, 0.5);
+}
+
+.title {
+  font-size: 1.1rem;
+  color: #FFD700;
+  margin: 10px 0;
+}
+
+.traceLine {
+  width: 40%;
+  height: 2px;
+  background: #00FF00;
+  margin: 20px 0;
+  position: relative;
+}
+
+.traceLine::before,
+.traceLine::after {
+  content: '';
+  position: absolute;
+  width: 10px;
+  height: 10px;
+  border: 2px solid #00FF00;
+  border-radius: 50%;
+  top: -4px;
+}
+
+.traceLine::before { left: 0; }
+.traceLine::after { right: 0; }
+
+.tagline {
+  font-size: 1rem;
+  color: #00FF00;
+  margin: 15px 0;
+}
+
+.linkTraces {
+  display: flex;
+  gap: 20px;
+  margin-top: 25px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.linkBtn {
+  color: #00FF00;
+  text-decoration: none;
+  padding: 12px 20px;
+  border: 1px solid #00FF00;
+  font-size: 0.85rem;
+  transition: all 0.3s ease;
+  position: relative;
+  background: rgba(0, 255, 0, 0.05);
+}
+
+.linkBtn:hover {
+  background: #00FF00;
+  color: #0A3D0A;
+  box-shadow: 0 0 20px rgba(0, 255, 0, 0.4);
+}
+
+.section {
+  padding: 50px 40px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.icHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 20px;
+  padding: 0 10px;
+}
+
+.icPin {
+  color: #FFD700;
+  font-size: 0.8rem;
+}
+
+.sectionTitle {
+  font-family: 'Orbitron', sans-serif;
+  font-size: 1.2rem;
+  letter-spacing: 2px;
+  border: 1px solid #00FF00;
+  padding: 10px 30px;
+  background: rgba(0, 255, 0, 0.1);
+}
+
+.chipBody {
+  background: rgba(0, 20, 0, 0.8);
+  border: 2px solid #00FF00;
+  padding: 25px;
+  margin-top: -1px;
+}
+
+.bio {
+  font-size: 1rem;
+  line-height: 1.8;
+  color: #00FF00;
+}
+
+.skillChips {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.chipCard {
+  border: 2px solid #00FF00;
+  background: rgba(0, 20, 0, 0.7);
+}
+
+.chipHeader {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 15px;
+  border-bottom: 1px solid #00FF00;
+  background: rgba(0, 255, 0, 0.1);
+  font-size: 0.8rem;
+}
+
+.chipDot {
+  width: 8px;
+  height: 8px;
+  background: #00FF00;
+  border-radius: 50%;
+  animation: blink 1s infinite;
+}
+
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.3; }
+}
+
+.chipContent {
+  padding: 15px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.skillTag {
+  padding: 6px 12px;
+  border: 1px solid #00FF00;
+  font-size: 0.75rem;
+  background: rgba(0, 255, 0, 0.05);
+}
+
+.expRows {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.expRow {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 20px;
+  border: 1px solid #00FF00;
+  background: rgba(0, 20, 0, 0.5);
+}
+
+.expTrace {
+  width: 30px;
+  height: 2px;
+  background: repeating-linear-gradient(90deg, #00FF00 0, #00FF00 5px, transparent 5px, transparent 10px);
+}
+
+.expNode {
+  width: 16px;
+  height: 16px;
+  border: 2px solid #FFD700;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.nodeIndicator {
+  font-size: 0.5rem;
+  color: #FFD700;
+}
+
+.expData {
+  flex: 1;
+}
+
+.expRole {
+  font-weight: 700;
+  font-size: 1rem;
+  margin: 0 0 5px;
+}
+
+.expCompany {
+  color: #FFD700;
+  font-size: 0.9rem;
+  margin: 0 0 5px;
+}
+
+.expDuration {
+  font-size: 0.8rem;
+  margin-bottom: 10px;
+}
+
+.metricsRow {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.metric {
+  font-size: 0.75rem;
+  padding: 4px 8px;
+  border: 1px solid #FFD700;
+  color: #FFD700;
+}
+
+.projectGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.projectBoard {
+  border: 2px solid #00FF00;
+  background: rgba(0, 20, 0, 0.7);
+  padding: 20px;
+}
+
+.boardHeader {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 15px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid rgba(0, 255, 0, 0.3);
+}
+
+.boardStatus {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #FF0000;
+}
+
+.boardStatus[data-status="completed"] {
+  background: #00FF00;
+}
+
+.boardStatus[data-status="active"] {
+  background: #00FF00;
+  animation: blink 1s infinite;
+}
+
+.boardTitle {
+  font-weight: 700;
+  font-size: 1rem;
+}
+
+.boardDesc {
+  font-size: 0.85rem;
+  line-height: 1.7;
+  margin-bottom: 15px;
+}
+
+.boardTech {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 15px;
+}
+
+.techChip {
+  font-size: 0.65rem;
+  padding: 4px 8px;
+  border: 1px solid #FFD700;
+  color: #FFD700;
+}
+
+.boardLink {
+  display: inline-block;
+  color: #0A3D0A;
+  background: #00FF00;
+  padding: 8px 15px;
+  text-decoration: none;
+  font-size: 0.75rem;
+  font-weight: 700;
+  transition: all 0.3s ease;
+}
+
+.boardLink:hover {
+  background: #FFD700;
+}
+
+.achievementGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.achievementUnit {
+  border: 2px solid #FFD700;
+  background: rgba(255, 215, 0, 0.05);
+  padding: 20px;
+}
+
+.unitHeader {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 15px;
+  font-size: 0.75rem;
+  color: #FFD700;
+}
+
+.unitLed {
+  width: 8px;
+  height: 8px;
+  background: #FFD700;
+  border-radius: 50%;
+  animation: blink 0.8s infinite;
+}
+
+.unitTitle {
+  font-weight: 700;
+  margin: 0 0 10px;
+  font-size: 0.95rem;
+}
+
+.unitDetail {
+  font-size: 0.8rem;
+  color: #aaa;
+  margin: 0 0 15px;
+  line-height: 1.6;
+}
+
+.unitIcon {
+  font-size: 1.5rem;
+}
+
+.footer {
+  padding: 50px 40px;
+  text-align: center;
+  border-top: 3px solid #00FF00;
+  position: relative;
+}
+
+.footerTrace {
+  width: 60%;
+  height: 2px;
+  background: repeating-linear-gradient(90deg, #00FF00 0, #00FF00 10px, transparent 10px, transparent 20px);
+  margin: 0 auto 20px;
+}
+
+.footerText {
+  font-size: 1rem;
+  margin: 10px 0;
+}
+
+.copyright {
+  font-size: 0.75rem;
+  color: #888;
+}
+
+@media (max-width: 768px) {
+  .root {
+    padding: 0 20px;
+  }
+
+  .hero {
+    padding: 50px 20px;
+  }
+
+  .name {
+    font-size: 2rem;
+    letter-spacing: 2px;
+  }
+
+  .title {
+    font-size: 0.95rem;
+  }
+
+  .linkTraces {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .section {
+    padding: 35px 20px;
+  }
+
+  .sectionTitle {
+    font-size: 1rem;
+    padding: 8px 20px;
+  }
+
+  .skillChips {
+    grid-template-columns: 1fr;
+  }
+
+  .expRow {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .expTrace {
+    display: none;
+  }
+
+  .projectGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .achievementGrid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 375px) {
+  .name {
+    font-size: 1.5rem;
+  }
+
+  .icHeader {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .sectionTitle {
+    font-size: 0.9rem;
+    width: 100%;
+    text-align: center;
+  }
+}

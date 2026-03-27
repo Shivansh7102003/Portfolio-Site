@@ -1,0 +1,596 @@
+/* ===== Theme 10: Magazine Editorial ===== */
+/* High-end print magazine aesthetic */
+
+.root {
+  --bg: #1C1C1E;
+  --bg-alt: #242426;
+  --text: #F5F5F7;
+  --text-muted: #A1A1A6;
+  --accent: #D4A574;
+  --accent-dim: rgba(212, 165, 116, 0.12);
+  --rule: rgba(255, 255, 255, 0.12);
+  --font-display: 'Playfair Display', 'Georgia', serif;
+  --font-body: 'Source Serif 4', 'Georgia', serif;
+  --font-sans: 'Inter', 'Helvetica Neue', sans-serif;
+
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-body);
+  line-height: 1.75;
+  overflow-x: hidden;
+}
+
+/* ===== Masthead ===== */
+.masthead {
+  padding: 60px 40px 40px;
+  text-align: center;
+  border-bottom: 3px double var(--rule);
+}
+.mastheadInner {
+  max-width: 700px;
+  margin: 0 auto;
+}
+.mastheadIssue {
+  font-family: var(--font-sans);
+  font-size: 0.6875rem;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  margin: 0 0 16px;
+}
+.mastheadRule {
+  width: 60px;
+  height: 1px;
+  background: var(--accent);
+  margin: 0 auto 16px;
+}
+.mastheadTitle {
+  font-family: var(--font-display);
+  font-size: clamp(2.5rem, 7vw, 5rem);
+  font-weight: 400;
+  font-style: italic;
+  margin: 0 0 16px;
+  letter-spacing: -0.01em;
+  line-height: 1.1;
+}
+.mastheadSubtitle {
+  font-family: var(--font-sans);
+  font-size: 0.75rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  margin: 0;
+}
+
+/* ===== Cover Story ===== */
+.coverStory {
+  padding: 80px 40px;
+}
+.coverInner {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+.coverGrid {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 60px;
+}
+.coverLabel {
+  font-family: var(--font-sans);
+  font-size: 0.625rem;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  color: var(--accent);
+  display: block;
+  margin-bottom: 24px;
+}
+.coverHeadline {
+  font-family: var(--font-body);
+  font-size: 1.125rem;
+  font-weight: 400;
+  line-height: 1.9;
+  margin: 0;
+  color: var(--text);
+}
+.dropCap {
+  font-family: var(--font-display);
+  font-size: 4.5rem;
+  float: left;
+  line-height: 0.8;
+  margin: 4px 12px 0 0;
+  color: var(--accent);
+  font-weight: 700;
+}
+.coverSidebar {
+  border-left: 1px solid var(--rule);
+  padding-left: 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+.sidebarBox {
+  padding: 0;
+}
+.sidebarTitle {
+  font-family: var(--font-sans);
+  font-size: 0.625rem;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin: 0 0 16px;
+}
+.sidebarLinks {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.sidebarLinks li {
+  margin-bottom: 8px;
+}
+.sidebarLinks a {
+  font-family: var(--font-sans);
+  font-size: 0.8125rem;
+  color: var(--text-muted);
+  text-decoration: none;
+  transition: color 0.2s;
+}
+.sidebarLinks a:hover {
+  color: var(--accent);
+}
+.pullQuote {
+  border-top: 2px solid var(--accent);
+  padding-top: 24px;
+}
+.pullQuote blockquote {
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  font-style: italic;
+  color: var(--accent);
+  margin: 0;
+  line-height: 1.6;
+}
+
+/* ===== Sections ===== */
+.section {
+  padding: 80px 40px;
+}
+.sectionAlt {
+  background: var(--bg-alt);
+}
+.sectionInner {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+.sectionHeader {
+  margin-bottom: 56px;
+}
+.sectionKicker {
+  font-family: var(--font-sans);
+  font-size: 0.625rem;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  color: var(--accent);
+  display: block;
+  margin-bottom: 8px;
+}
+.sectionHeading {
+  font-family: var(--font-display);
+  font-size: clamp(1.75rem, 4vw, 2.75rem);
+  font-weight: 400;
+  font-style: italic;
+  margin: 0 0 16px;
+}
+.sectionRule {
+  width: 40px;
+  height: 2px;
+  background: var(--accent);
+}
+
+/* ===== Toolkit (Skills) ===== */
+.toolkitGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 48px;
+}
+.toolkitTier {
+  font-family: var(--font-display);
+  font-size: 1.125rem;
+  font-weight: 400;
+  margin: 0 0 8px;
+  font-style: italic;
+}
+.toolkitDesc {
+  font-family: var(--font-sans);
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  margin: 0 0 20px;
+  line-height: 1.7;
+}
+.toolkitItems {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+.toolkitItem {
+  font-family: var(--font-sans);
+  font-size: 0.8125rem;
+  color: var(--text);
+  padding: 12px 0;
+  border-bottom: 1px solid var(--rule);
+}
+.toolkitItem:last-child {
+  border-bottom: none;
+}
+
+/* ===== Career (Experience) ===== */
+.careerList {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+.careerEntry {
+  display: flex;
+  gap: 32px;
+  padding: 40px 0;
+  border-bottom: 1px solid var(--rule);
+}
+.careerEntry:first-child {
+  padding-top: 0;
+}
+.careerEntry:last-child {
+  border-bottom: none;
+}
+.careerNumber {
+  font-family: var(--font-display);
+  font-size: 2rem;
+  color: var(--accent);
+  flex-shrink: 0;
+  width: 56px;
+  opacity: 0.5;
+}
+.careerContent {
+  flex: 1;
+}
+.careerHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 4px;
+}
+.careerHeader h3 {
+  font-family: var(--font-display);
+  font-size: 1.375rem;
+  font-weight: 400;
+  margin: 0;
+  font-style: italic;
+}
+.careerDuration {
+  font-family: var(--font-sans);
+  font-size: 0.6875rem;
+  letter-spacing: 0.1em;
+  color: var(--text-muted);
+}
+.careerCompany {
+  font-family: var(--font-sans);
+  font-size: 0.75rem;
+  color: var(--accent);
+  margin: 0 0 16px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+.careerBody {
+  margin-bottom: 16px;
+}
+.careerHighlight {
+  font-size: 0.9375rem;
+  color: var(--text-muted);
+  margin: 0 0 8px;
+  line-height: 1.75;
+}
+.careerMetrics {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+.careerMetric {
+  font-family: var(--font-sans);
+  font-size: 0.6875rem;
+  letter-spacing: 0.08em;
+  color: var(--accent);
+  padding: 6px 14px;
+  border: 1px solid var(--accent);
+}
+
+/* ===== Works (Projects) ===== */
+.worksGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 32px;
+}
+.workCard {
+  padding: 32px;
+  border: 1px solid var(--rule);
+}
+.workCardFeatured {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  border: 2px solid var(--accent);
+  padding: 40px;
+}
+.workHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+.workNumber {
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  color: var(--accent);
+  opacity: 0.4;
+}
+.workBadges {
+  display: flex;
+  gap: 8px;
+}
+.workTier {
+  font-family: var(--font-sans);
+  font-size: 0.5625rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  padding: 4px 10px;
+  border: 1px solid;
+}
+.tierFlagship {
+  color: var(--accent);
+  border-color: var(--accent);
+}
+.tierMajor {
+  color: var(--text);
+  border-color: var(--text-muted);
+}
+.tierSide {
+  color: var(--text-muted);
+  border-color: var(--rule);
+}
+.workStatus {
+  font-family: var(--font-sans);
+  font-size: 0.5625rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+.workCard h3 {
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  font-weight: 400;
+  font-style: italic;
+  margin: 0 0 12px;
+}
+.workDesc {
+  font-size: 0.9375rem;
+  color: var(--text-muted);
+  margin: 0 0 16px;
+  line-height: 1.7;
+}
+.workStack {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+.workStack span {
+  font-family: var(--font-sans);
+  font-size: 0.625rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+.workStack span::after {
+  content: ' ·';
+  color: var(--accent);
+}
+.workStack span:last-child::after {
+  content: '';
+}
+.workLink {
+  font-family: var(--font-sans);
+  font-size: 0.75rem;
+  color: var(--accent);
+  text-decoration: none;
+  letter-spacing: 0.05em;
+  transition: opacity 0.2s;
+}
+.workLink:hover {
+  opacity: 0.7;
+}
+
+/* ===== Honors (Achievements) ===== */
+.honorsGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 32px;
+}
+.honorCard {
+  text-align: center;
+  padding: 32px 16px;
+  border: 1px solid var(--rule);
+}
+.honorIcon {
+  font-size: 1.75rem;
+  display: block;
+  margin-bottom: 16px;
+}
+.honorCard h3 {
+  font-family: var(--font-display);
+  font-size: 1rem;
+  font-weight: 400;
+  font-style: italic;
+  margin: 0 0 8px;
+}
+.honorCard p {
+  font-family: var(--font-sans);
+  font-size: 0.6875rem;
+  color: var(--text-muted);
+  margin: 0;
+  line-height: 1.6;
+}
+
+/* ===== Colophon (Footer) ===== */
+.colophon {
+  padding: 60px 40px;
+}
+.colophonInner {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+.colophonRule {
+  width: 100%;
+  height: 1px;
+  background: var(--rule);
+  margin-bottom: 40px;
+}
+.colophonGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px;
+  margin-bottom: 40px;
+}
+.colophonLabel {
+  font-family: var(--font-sans);
+  font-size: 0.5625rem;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  margin: 0 0 8px;
+}
+.colophonName {
+  font-family: var(--font-display);
+  font-size: 1.125rem;
+  font-style: italic;
+  margin: 0;
+}
+.colophonLink {
+  font-family: var(--font-sans);
+  font-size: 0.8125rem;
+  color: var(--accent);
+  text-decoration: none;
+}
+.colophonLink:hover {
+  opacity: 0.7;
+}
+.colophonSocial {
+  display: flex;
+  gap: 16px;
+}
+.colophonSocial a {
+  font-family: var(--font-sans);
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  text-decoration: none;
+  letter-spacing: 0.1em;
+  transition: color 0.2s;
+}
+.colophonSocial a:hover {
+  color: var(--accent);
+}
+.colophonFine {
+  font-family: var(--font-sans);
+  font-size: 0.625rem;
+  color: var(--text-muted);
+  text-align: center;
+  letter-spacing: 0.1em;
+  margin: 0;
+  opacity: 0.5;
+}
+
+/* ===== Responsive: Tablet ===== */
+@media (max-width: 768px) {
+  .masthead, .coverStory, .section, .colophon {
+    padding-left: 24px;
+    padding-right: 24px;
+  }
+  .coverGrid {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+  .coverSidebar {
+    border-left: none;
+    border-top: 1px solid var(--rule);
+    padding-left: 0;
+    padding-top: 32px;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 24px;
+  }
+  .coverSidebar > * {
+    flex: 1;
+    min-width: 200px;
+  }
+  .toolkitGrid {
+    grid-template-columns: 1fr;
+    gap: 36px;
+  }
+  .worksGrid {
+    grid-template-columns: 1fr;
+  }
+  .workCardFeatured {
+    grid-template-columns: 1fr;
+  }
+  .honorsGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .colophonGrid {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+  .careerEntry {
+    gap: 20px;
+  }
+  .careerNumber {
+    width: 36px;
+    font-size: 1.25rem;
+  }
+}
+
+/* ===== Responsive: Mobile ===== */
+@media (max-width: 375px) {
+  .masthead, .coverStory, .section, .colophon {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+  .mastheadTitle {
+    font-size: 2rem;
+  }
+  .coverHeadline {
+    font-size: 1rem;
+  }
+  .dropCap {
+    font-size: 3rem;
+  }
+  .sectionHeading {
+    font-size: 1.5rem;
+  }
+  .careerEntry {
+    flex-direction: column;
+    gap: 8px;
+    padding: 24px 0;
+  }
+  .careerHeader {
+    flex-direction: column;
+    gap: 4px;
+  }
+  .honorsGrid {
+    grid-template-columns: 1fr;
+  }
+  .coverSidebar {
+    flex-direction: column;
+  }
+  .coverSidebar > * {
+    min-width: unset;
+  }
+}
