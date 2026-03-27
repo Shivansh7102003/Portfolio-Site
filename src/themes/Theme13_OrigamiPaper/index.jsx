@@ -243,39 +243,37 @@ export default function Theme13_OrigamiPaper({ data }) {
 
       {/* Projects */}
       <section id="projects" className={styles.section}>
-        <FoldReveal delay={100}>
-          <div className={styles.sectionLabel}>
-            <span className={styles.sectionNum}>04</span>
-            <span className={styles.sectionFoldMark}>&#9670;</span>
-          </div>
-          <h2 className={styles.sectionTitle}>Paper Creations</h2>
-          <div className={styles.projectsGrid}>
-            {(projects || []).map((proj, i) => (
-              <PaperCard
-                key={proj.id || i}
-                fold={['top-right', 'top-left', 'bottom-right', 'bottom-left'][i % 4]}
-                className={styles.projectCard}
-              >
-                <div className={styles.projectHeader}>
-                  <span className={styles.projectStatus} data-status={proj.status}>{proj.status}</span>
-                  <span className={styles.projectNum}>#{String(i + 1).padStart(2, '0')}</span>
-                </div>
-                <h3 className={styles.projectName}>{proj.name}</h3>
-                <p className={styles.projectDesc}>{proj.description}</p>
-                <div className={styles.projectTech}>
-                  {(proj.techStack || []).map((t) => (
-                    <span key={t} className={styles.techPill}>{t}</span>
-                  ))}
-                </div>
-                {proj.githubUrl && (
-                  <a href={proj.githubUrl} target="_blank" rel="noreferrer" className={styles.projectLink}>
-                    Unfold &#8594;
-                  </a>
-                )}
-              </PaperCard>
-            ))}
-          </div>
-        </FoldReveal>
+        <div className={styles.sectionLabel}>
+          <span className={styles.sectionNum}>04</span>
+          <span className={styles.sectionFoldMark}>&#9670;</span>
+        </div>
+        <h2 className={styles.sectionTitle}>Paper Creations</h2>
+        <div className={styles.projectsGrid}>
+          {(projects || []).map((proj, i) => (
+            <PaperCard
+              key={proj.id || i}
+              fold={['top-right', 'top-left', 'bottom-right', 'bottom-left'][i % 4]}
+              className={styles.projectCard}
+            >
+              <div className={styles.projectHeader}>
+                <span className={styles.projectStatus} data-status={proj.status}>{proj.status}</span>
+                <span className={styles.projectNum}>#{String(i + 1).padStart(2, '0')}</span>
+              </div>
+              <h3 className={styles.projectName}>{proj.name}</h3>
+              <p className={styles.projectDesc}>{proj.description}</p>
+              <div className={styles.projectTech}>
+                {(proj.techStack || []).map((t) => (
+                  <span key={t} className={styles.techPill}>{t}</span>
+                ))}
+              </div>
+              {proj.githubUrl && (
+                <a href={proj.githubUrl} target="_blank" rel="noreferrer" className={styles.projectLink}>
+                  Unfold &#8594;
+                </a>
+              )}
+            </PaperCard>
+          ))}
+        </div>
       </section>
 
       {/* Achievements */}

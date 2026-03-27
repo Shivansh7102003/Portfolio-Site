@@ -14,15 +14,7 @@ function selectTheme() {
     if (parsed >= 1 && parsed <= THEME_COUNT) return parsed - 1;
   }
 
-  const stored = sessionStorage.getItem('portfolio-theme');
-  if (stored !== null) {
-    const parsed = parseInt(stored, 10);
-    if (parsed >= 0 && parsed < THEME_COUNT) return parsed;
-  }
-
-  const random = Math.floor(Math.random() * THEME_COUNT);
-  sessionStorage.setItem('portfolio-theme', random);
-  return random;
+  return Math.floor(Math.random() * THEME_COUNT);
 }
 
 export function ThemeProvider({ children }) {
@@ -30,7 +22,6 @@ export function ThemeProvider({ children }) {
 
   const switchTheme = useCallback((newIndex) => {
     const clamped = Math.max(0, Math.min(THEME_COUNT - 1, newIndex));
-    sessionStorage.setItem('portfolio-theme', clamped);
     setThemeIndex(clamped);
     const url = new URL(window.location);
     url.searchParams.set('theme', clamped + 1);
