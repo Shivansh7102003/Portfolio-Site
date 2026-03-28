@@ -26,6 +26,7 @@ export default function Theme02_Terminal({ data }) {
               <a href={meta.links.github}>github/</a>
               <a href={meta.links.linkedin}>linkedin/</a>
               <a href={`mailto:${meta.email}`}>email/</a>
+              {meta.links.resume && <a href={meta.links.resume}>resume/</a>}
             </div>
           </div>
         </div>

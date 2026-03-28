@@ -24,6 +24,9 @@ export default function Theme01_NeuralNetwork({ data }) {
           <div className={styles.links}>
             <a href={meta.links.github} target="_blank" rel="noopener noreferrer">GitHub</a>
             <a href={meta.links.linkedin} target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            {meta.links.resume && (
+              <a href={meta.links.resume} target="_blank" rel="noopener noreferrer">Resume</a>
+            )}
           </div>
         </div>
       </section>
@@ -109,6 +112,9 @@ export default function Theme01_NeuralNetwork({ data }) {
           <a href={`mailto:${meta.email}`}>{meta.email}</a>
           <a href={meta.links.github} target="_blank" rel="noopener noreferrer">GitHub</a>
           <a href={meta.links.linkedin} target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          {meta.links.resume && (
+            <a href={meta.links.resume} target="_blank" rel="noopener noreferrer">Resume</a>
+          )}
         </div>
       </footer>
     </div>

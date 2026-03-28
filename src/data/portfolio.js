@@ -9,7 +9,7 @@ const portfolioData = {
     links: {
       github: "https://github.com/Shivansh7102003",
       linkedin: "https://www.linkedin.com/in/shivansh-sharma-a2006424a",
-      resume: null
+      resume: "/resume.pdf"
     }
   },
 
@@ -150,75 +150,6 @@ const portfolioData = {
       githubUrl: "https://github.com/Shivansh7102003/ragaii",
       metrics: [],
       license: "MIT"
-    },
-    {
-      id: "ai-agents-journey",
-      name: "AI Agents Journey",
-      description: "A learning repository documenting the journey from basic AI agents to complex multi-agent architectures.",
-      longDescription: "Hands-on experiments progressing from simple agent patterns to sophisticated multi-agent orchestration.",
-      status: "complete",
-      tier: "supporting",
-      techStack: ["Jupyter Notebook", "Python"],
-      githubUrl: "https://github.com/Shivansh7102003/ai-agents-journey",
-      metrics: []
-    },
-    {
-      id: "nasa-space-apps",
-      name: "NASA Space Apps",
-      description: "NASA Space Apps Challenge project — applying ML techniques to space-related datasets.",
-      longDescription: "Applied machine learning to analyze and visualize space-related datasets for the NASA Space Apps Challenge.",
-      status: "complete",
-      tier: "supporting",
-      techStack: ["Python"],
-      githubUrl: "https://github.com/Shivansh7102003/nasa-space-apps-1",
-      metrics: [],
-      stars: 1,
-      license: "MIT"
-    },
-    {
-      id: "celebal-final",
-      name: "Celebal Final Project",
-      description: "Capstone project from Celebal Technologies internship — end-to-end ML pipeline with deployment.",
-      longDescription: "Complete machine learning pipeline from data ingestion through model training to deployment.",
-      status: "complete",
-      tier: "supporting",
-      techStack: ["Jupyter Notebook", "Python"],
-      githubUrl: "https://github.com/Shivansh7102003/celebal-final-project",
-      metrics: []
-    },
-    {
-      id: "amazon-ml",
-      name: "Amazon ML Challenge",
-      description: "Competitive ML challenge entry — applying classification/prediction models to Amazon dataset.",
-      longDescription: "Applied advanced classification and prediction models to Amazon's dataset for competitive ML challenge.",
-      status: "complete",
-      tier: "supporting",
-      techStack: ["Python"],
-      githubUrl: "https://github.com/Shivansh7102003/amazon-ml-challenge",
-      metrics: []
-    },
-
-    {
-      id: "face-recognition",
-      name: "Advanced Face Recognition System",
-      description: "CNN-based face recognition with augmentation and hyperparameter tuning.",
-      longDescription: "Built a production-grade face recognition system using convolutional neural networks with data augmentation and extensive hyperparameter tuning.",
-      status: "complete",
-      tier: "learning",
-      techStack: ["Python", "TensorFlow", "OpenCV", "CNNs"],
-      githubUrl: null,
-      metrics: ["78% accuracy", "+34% reliability", "-40% inference time"]
-    },
-    {
-      id: "dedup-simulator",
-      name: "Cloud Data Deduplication Simulator",
-      description: "SHA-256 hashing based deduplication system.",
-      longDescription: "Built a cloud data deduplication simulator using SHA-256 hashing to identify and eliminate redundant data blocks.",
-      status: "complete",
-      tier: "learning",
-      techStack: ["Python", "SHA-256"],
-      githubUrl: null,
-      metrics: ["-65% redundant data", "-32% storage cost", "98% detection precision"]
     }
   ],
 
