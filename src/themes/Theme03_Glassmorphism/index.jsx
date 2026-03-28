@@ -33,6 +33,9 @@ export default function Theme03_Glassmorphism({ data }) {
           <div className={styles.heroActions}>
             <a href={`mailto:${meta.email}`} className={styles.btnPrimary}>Contact Me</a>
             <a href={meta.links.github} target="_blank" rel="noopener noreferrer" className={styles.btnSecondary}>GitHub</a>
+            {meta.links.resume && (
+              <a href={meta.links.resume} target="_blank" rel="noopener noreferrer" className={styles.btnSecondary} download>Resume ↓</a>
+            )}
           </div>
         </div>
       </header>
@@ -146,7 +149,7 @@ export default function Theme03_Glassmorphism({ data }) {
         <div className={styles.achievementsGrid}>
           {achievements.map((ach, i) => (
             <div key={i} className={styles.glassCard}>
-              <span className={styles.achIcon}>{ach.icon}</span>
+              <span className={styles.achIcon}>{ach.icon === 'trophy' ? '🏆' : '📄'}</span>
               <h3>{ach.title}</h3>
               <p>{ach.detail}</p>
             </div>
@@ -161,6 +164,9 @@ export default function Theme03_Glassmorphism({ data }) {
             <a href={`mailto:${meta.email}`}>{meta.email}</a>
             <a href={meta.links.github} target="_blank" rel="noopener noreferrer">GitHub</a>
             <a href={meta.links.linkedin} target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            {meta.links.resume && (
+              <a href={meta.links.resume} target="_blank" rel="noopener noreferrer" download>Resume</a>
+            )}
           </div>
         </div>
       </footer>

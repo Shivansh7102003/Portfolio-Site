@@ -27,6 +27,11 @@ export default function Theme17_GradientMesh({ data }) {
             <a href={`mailto:${meta.email}`} className={styles.linkBtn}>
               <span>@</span> Email
             </a>
+            {meta.links.resume && (
+              <a href={meta.links.resume} target="_blank" rel="noopener noreferrer" className={styles.linkBtn} download>
+                <span>↓</span> Resume
+              </a>
+            )}
           </div>
         </div>
       </header>
@@ -141,6 +146,9 @@ export default function Theme17_GradientMesh({ data }) {
           <a href={meta.links.github}>GitHub</a>
           <a href={meta.links.linkedin}>LinkedIn</a>
           <a href={`mailto:${meta.email}`}>Email</a>
+          {meta.links.resume && (
+            <a href={meta.links.resume} target="_blank" rel="noopener noreferrer" download>Resume</a>
+          )}
         </div>
         <p className={styles.copyright}>© {new Date().getFullYear()} {meta.name}</p>
       </footer>

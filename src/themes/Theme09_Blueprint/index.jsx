@@ -38,6 +38,12 @@ export default function Theme09_Blueprint({ data }) {
                   <span className={styles.revLabel}>LINKEDIN</span>
                   <a href={meta.links.linkedin} target="_blank" rel="noreferrer" className={styles.revValue}>{meta.links.linkedin}</a>
                 </div>
+                {meta.links.resume && (
+                  <div className={styles.revRow}>
+                    <span className={styles.revLabel}>RESUME</span>
+                    <a href={meta.links.resume} target="_blank" rel="noreferrer" className={styles.revValue} download>Download PDF</a>
+                  </div>
+                )}
               </div>
             </div>
           </div>
@@ -215,7 +221,7 @@ export default function Theme09_Blueprint({ data }) {
           <div className={styles.certGrid}>
             {achievements.map((a, idx) => (
               <div key={idx} className={styles.certCard}>
-                <div className={styles.certStamp}>{a.icon}</div>
+                <div className={styles.certStamp}>{a.icon === 'trophy' ? '🏆' : '📄'}</div>
                 <div className={styles.certInfo}>
                   <h3>{a.title}</h3>
                   <p>{a.detail}</p>
@@ -243,6 +249,12 @@ export default function Theme09_Blueprint({ data }) {
               <span className={styles.footerLabel}>SCALE</span>
               <span>1:1</span>
             </div>
+            {meta.links.resume && (
+              <div className={styles.footerRow}>
+                <span className={styles.footerLabel}>RESUME</span>
+                <a href={meta.links.resume} target="_blank" rel="noreferrer" className={styles.drawingLink} download>Download PDF</a>
+              </div>
+            )}
           </div>
         </div>
       </footer>

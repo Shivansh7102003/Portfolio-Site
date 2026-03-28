@@ -35,6 +35,9 @@ export default function Theme10_MagazineEditorial({ data }) {
                   <li><a href={`mailto:${meta.email}`}>{meta.email}</a></li>
                   <li><a href={meta.links.github} target="_blank" rel="noreferrer">GitHub</a></li>
                   <li><a href={meta.links.linkedin} target="_blank" rel="noreferrer">LinkedIn</a></li>
+                  {meta.links.resume && (
+                    <li><a href={meta.links.resume} target="_blank" rel="noreferrer" download>Resume ↓</a></li>
+                  )}
                 </ul>
               </div>
               <div className={styles.pullQuote}>
@@ -180,7 +183,7 @@ export default function Theme10_MagazineEditorial({ data }) {
           <div className={styles.honorsGrid}>
             {achievements.map((a, idx) => (
               <div key={idx} className={styles.honorCard}>
-                <span className={styles.honorIcon}>{a.icon}</span>
+                <span className={styles.honorIcon}>{a.icon === 'trophy' ? '🏆' : '📄'}</span>
                 <h3>{a.title}</h3>
                 <p>{a.detail}</p>
               </div>
@@ -209,6 +212,12 @@ export default function Theme10_MagazineEditorial({ data }) {
                 <a href={meta.links.linkedin} target="_blank" rel="noreferrer">LI</a>
               </div>
             </div>
+            {meta.links.resume && (
+              <div>
+                <p className={styles.colophonLabel}>Resume</p>
+                <a href={meta.links.resume} target="_blank" rel="noreferrer" className={styles.colophonLink} download>Download PDF</a>
+              </div>
+            )}
           </div>
           <p className={styles.colophonFine}>
             Crafted with care. All rights reserved.

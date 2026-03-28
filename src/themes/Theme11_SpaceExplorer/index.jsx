@@ -167,6 +167,9 @@ export default function Theme11_SpaceExplorer({ data }) {
           <div className={styles.heroCTA}>
             <a href="#projects" className={styles.ctaPrimary}>Explore Missions</a>
             <a href={`mailto:${meta?.email}`} className={styles.ctaSecondary}>Transmit Signal</a>
+            {meta?.links?.resume && (
+              <a href={meta.links.resume} target="_blank" rel="noreferrer" className={styles.ctaSecondary} download>Resume ↓</a>
+            )}
           </div>
         </div>
       </section>
@@ -199,6 +202,11 @@ export default function Theme11_SpaceExplorer({ data }) {
                 {meta?.links?.linkedin && (
                   <a href={meta.links.linkedin} target="_blank" rel="noreferrer" className={styles.aboutLink}>
                     LinkedIn
+                  </a>
+                )}
+                {meta?.links?.resume && (
+                  <a href={meta.links.resume} target="_blank" rel="noreferrer" className={styles.aboutLink} download>
+                    Resume
                   </a>
                 )}
               </div>
@@ -334,6 +342,7 @@ export default function Theme11_SpaceExplorer({ data }) {
             {meta?.links?.github && <a href={meta.links.github} target="_blank" rel="noreferrer">GitHub</a>}
             {meta?.links?.linkedin && <a href={meta.links.linkedin} target="_blank" rel="noreferrer">LinkedIn</a>}
             {meta?.email && <a href={`mailto:${meta.email}`}>Email</a>}
+            {meta?.links?.resume && <a href={meta.links.resume} target="_blank" rel="noreferrer" download>Resume</a>}
           </div>
           <p className={styles.footerCopy}>&copy; {new Date().getFullYear()} {meta?.name}. All systems nominal.</p>
         </div>

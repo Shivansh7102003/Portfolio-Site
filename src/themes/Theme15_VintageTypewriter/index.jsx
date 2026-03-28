@@ -22,6 +22,12 @@ export default function Theme15_VintageTypewriter({ data }) {
           <a href={meta.links.linkedin} className={styles.linkItem}>linkedin</a>
           <span className={styles.separator}>|</span>
           <a href={`mailto:${meta.email}`} className={styles.linkItem}>email</a>
+          {meta.links.resume && (
+            <>
+              <span className={styles.separator}>|</span>
+              <a href={meta.links.resume} target="_blank" rel="noopener noreferrer" className={styles.linkItem} download>resume ↓</a>
+            </>
+          )}
         </div>
       </header>
 

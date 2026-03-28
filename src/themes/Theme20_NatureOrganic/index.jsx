@@ -118,6 +118,9 @@ const NatureOrganic = ({ data }) => {
               {meta?.email && (
                 <a href={`mailto:${meta.email}`} className={styles.socialLink}>Email</a>
               )}
+              {meta?.links?.resume && (
+                <a href={meta.links.resume} target="_blank" rel="noopener noreferrer" className={styles.socialLink} download>Resume ↓</a>
+              )}
             </div>
           </div>
           <div className={styles.heroVisual}>
@@ -338,7 +341,7 @@ const NatureOrganic = ({ data }) => {
               style={{ '--card-delay': `${index * 0.12}s` }}
             >
               <div className={styles.achievementBloom}>
-                <span className={styles.achievementIcon}>{achievement.icon}</span>
+                <span className={styles.achievementIcon}>{achievement.icon === 'trophy' ? '🏆' : achievement.icon === 'star' ? '⭐' : '🏅'}</span>
               </div>
               <h3 className={styles.achievementTitle}>{achievement.title}</h3>
               <p className={styles.achievementDetail}>{achievement.detail}</p>
@@ -371,6 +374,9 @@ const NatureOrganic = ({ data }) => {
                 )}
                 {meta?.links?.linkedin && (
                   <a href={meta.links.linkedin} target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                )}
+                {meta?.links?.resume && (
+                  <a href={meta.links.resume} target="_blank" rel="noopener noreferrer" download>Resume</a>
                 )}
               </div>
             </div>

@@ -156,6 +156,11 @@ export default function Theme12_DataDashboard({ data }) {
           <a href={`mailto:${meta?.email}`} className={styles.sidebarContactBtn}>
             Contact
           </a>
+          {meta?.links?.resume && (
+            <a href={meta.links.resume} target="_blank" rel="noreferrer" className={styles.sidebarContactBtn} download>
+              Resume
+            </a>
+          )}
         </div>
       </aside>
 
@@ -174,6 +179,9 @@ export default function Theme12_DataDashboard({ data }) {
               )}
               {meta?.links?.linkedin && (
                 <a href={meta.links.linkedin} target="_blank" rel="noreferrer" className={styles.topbarLink}>LinkedIn</a>
+              )}
+              {meta?.links?.resume && (
+                <a href={meta.links.resume} target="_blank" rel="noreferrer" className={styles.topbarLink} download>Resume</a>
               )}
             </div>
             <div className={styles.avatar}>

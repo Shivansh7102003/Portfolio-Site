@@ -128,6 +128,9 @@ export default function Theme13_OrigamiPaper({ data }) {
             <div className={styles.heroActions}>
               <a href="#about" className={styles.heroBtnPrimary}>Unfold Story</a>
               <a href="#projects" className={styles.heroBtnSecondary}>View Creations</a>
+              {meta?.links?.resume && (
+                <a href={meta.links.resume} target="_blank" rel="noreferrer" className={styles.heroBtnSecondary} download>Resume ↓</a>
+              )}
             </div>
           </div>
           <div className={styles.heroDecoration}>
@@ -165,6 +168,11 @@ export default function Theme13_OrigamiPaper({ data }) {
                 {meta?.links?.linkedin && (
                   <a href={meta.links.linkedin} target="_blank" rel="noreferrer" className={styles.cardLink}>
                     &#9679; LinkedIn
+                  </a>
+                )}
+                {meta?.links?.resume && (
+                  <a href={meta.links.resume} target="_blank" rel="noreferrer" className={styles.cardLink} download>
+                    &#9679; Resume
                   </a>
                 )}
               </div>
@@ -309,6 +317,7 @@ export default function Theme13_OrigamiPaper({ data }) {
             {meta?.links?.github && <a href={meta.links.github} target="_blank" rel="noreferrer">GitHub</a>}
             {meta?.links?.linkedin && <a href={meta.links.linkedin} target="_blank" rel="noreferrer">LinkedIn</a>}
             {meta?.email && <a href={`mailto:${meta.email}`}>Email</a>}
+            {meta?.links?.resume && <a href={meta.links.resume} target="_blank" rel="noreferrer" download>Resume</a>}
           </div>
           <p className={styles.footerCopy}>&copy; {new Date().getFullYear()}</p>
         </div>

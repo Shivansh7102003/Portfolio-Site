@@ -36,6 +36,9 @@ export default function Theme04_Brutalist({ data }) {
               <a href={`mailto:${meta.email}`} className={styles.heroCta}>EMAIL ME</a>
               <a href={meta.links.github} target="_blank" rel="noopener noreferrer" className={styles.heroLink}>GITHUB ↗</a>
               <a href={meta.links.linkedin} target="_blank" rel="noopener noreferrer" className={styles.heroLink}>LINKEDIN ↗</a>
+              {meta.links.resume && (
+                <a href={meta.links.resume} target="_blank" rel="noopener noreferrer" className={styles.heroCta} download>RESUME ↓</a>
+              )}
             </div>
           </div>
         </div>
@@ -153,7 +156,7 @@ export default function Theme04_Brutalist({ data }) {
         <div className={styles.achList}>
           {achievements.map((ach, i) => (
             <div key={i} className={styles.achItem}>
-              <span className={styles.achIcon}>{ach.icon}</span>
+              <span className={styles.achIcon}>{ach.icon === 'trophy' ? '🏆' : '📄'}</span>
               <div className={styles.achContent}>
                 <h3 className={styles.achTitle}>{ach.title}</h3>
                 <p className={styles.achDetail}>{ach.detail}</p>
@@ -170,6 +173,9 @@ export default function Theme04_Brutalist({ data }) {
             <a href={`mailto:${meta.email}`}>{meta.email}</a>
             <a href={meta.links.github} target="_blank" rel="noopener noreferrer">GITHUB</a>
             <a href={meta.links.linkedin} target="_blank" rel="noopener noreferrer">LINKEDIN</a>
+            {meta.links.resume && (
+              <a href={meta.links.resume} target="_blank" rel="noopener noreferrer" download>RESUME</a>
+            )}
           </div>
           <div className={styles.footerCopy}>© {new Date().getFullYear()} ALL RIGHTS RESERVED</div>
         </div>

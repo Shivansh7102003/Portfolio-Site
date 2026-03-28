@@ -122,6 +122,11 @@ export default function Theme14_NeonNight({ data }) {
               <a href="#about" className={styles.btnOutline}>
                 About Me
               </a>
+              {meta?.links?.resume && (
+                <a href={meta.links.resume} target="_blank" rel="noreferrer" className={styles.btnOutline} download>
+                  Resume ↓
+                </a>
+              )}
             </div>
           </div>
           <div className={styles.heroRight}>
@@ -179,6 +184,11 @@ export default function Theme14_NeonNight({ data }) {
                   {meta?.links?.linkedin && (
                     <a href={meta.links.linkedin} target="_blank" rel="noreferrer" className={styles.aboutLink}>
                       &#9654; LinkedIn
+                    </a>
+                  )}
+                  {meta?.links?.resume && (
+                    <a href={meta.links.resume} target="_blank" rel="noreferrer" className={styles.aboutLink} download>
+                      &#9654; Resume
                     </a>
                   )}
                 </div>
@@ -351,6 +361,7 @@ export default function Theme14_NeonNight({ data }) {
             {meta?.links?.github && <a href={meta.links.github} target="_blank" rel="noreferrer">GitHub</a>}
             {meta?.links?.linkedin && <a href={meta.links.linkedin} target="_blank" rel="noreferrer">LinkedIn</a>}
             {meta?.email && <a href={`mailto:${meta.email}`}>Email</a>}
+            {meta?.links?.resume && <a href={meta.links.resume} target="_blank" rel="noreferrer" download>Resume</a>}
           </div>
           <p className={styles.footerCopy}>&copy; {new Date().getFullYear()} {meta?.name}</p>
         </div>

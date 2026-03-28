@@ -36,6 +36,9 @@ export default function Theme05_Neomorphism({ data }) {
             <a href={`mailto:${meta.email}`} className={styles.btnRaised}>Get in Touch</a>
             <a href={meta.links.github} target="_blank" rel="noopener noreferrer" className={styles.btnInset}>GitHub</a>
             <a href={meta.links.linkedin} target="_blank" rel="noopener noreferrer" className={styles.btnInset}>LinkedIn</a>
+            {meta.links.resume && (
+              <a href={meta.links.resume} target="_blank" rel="noopener noreferrer" className={styles.btnInset} download>Resume ↓</a>
+            )}
           </div>
         </div>
       </header>
@@ -159,7 +162,7 @@ export default function Theme05_Neomorphism({ data }) {
           {achievements.map((ach, i) => (
             <div key={i} className={styles.achCard}>
               <div className={styles.achIconWrap}>
-                <span className={styles.achIcon}>{ach.icon}</span>
+                <span className={styles.achIcon}>{ach.icon === 'trophy' ? '🏆' : '📄'}</span>
               </div>
               <h3>{ach.title}</h3>
               <p>{ach.detail}</p>
@@ -178,6 +181,9 @@ export default function Theme05_Neomorphism({ data }) {
             <a href={`mailto:${meta.email}`} className={styles.footerLink}>{meta.email}</a>
             <a href={meta.links.github} target="_blank" rel="noopener noreferrer" className={styles.footerLink}>GitHub</a>
             <a href={meta.links.linkedin} target="_blank" rel="noopener noreferrer" className={styles.footerLink}>LinkedIn</a>
+            {meta.links.resume && (
+              <a href={meta.links.resume} target="_blank" rel="noopener noreferrer" className={styles.footerLink} download>Resume</a>
+            )}
           </div>
           <p className={styles.footerCopy}>© {new Date().getFullYear()} {meta.name}. All rights reserved.</p>
         </div>

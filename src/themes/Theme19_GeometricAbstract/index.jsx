@@ -84,6 +84,9 @@ const GeometricAbstract = ({ data }) => {
             <div className={styles.heroCTA}>
               <a href="#projects" className={styles.btnPrimary}>VIEW WORK</a>
               <a href="#about" className={styles.btnOutline}>ABOUT ME</a>
+              {meta?.links?.resume && (
+                <a href={meta.links.resume} target="_blank" rel="noopener noreferrer" className={styles.btnOutline} download>RESUME ↓</a>
+              )}
             </div>
           </div>
           <div className={styles.heroBlockBlue} />
@@ -101,6 +104,9 @@ const GeometricAbstract = ({ data }) => {
               )}
               {meta?.email && (
                 <a href={`mailto:${meta.email}`} className={styles.heroLink}>EM</a>
+              )}
+              {meta?.links?.resume && (
+                <a href={meta.links.resume} target="_blank" rel="noopener noreferrer" className={styles.heroLink} download>CV</a>
               )}
             </div>
           </div>
@@ -262,7 +268,7 @@ const GeometricAbstract = ({ data }) => {
               className={styles.achievementTile}
               style={{ '--tile-color': ['#FF5252', '#2979FF', '#FFD740', '#000000'][index % 4] }}
             >
-              <div className={styles.achievementIcon}>{achievement.icon}</div>
+              <div className={styles.achievementIcon}>{achievement.icon === 'trophy' ? '🏆' : achievement.icon === 'star' ? '⭐' : '🏅'}</div>
               <h3 className={styles.achievementTitle}>{achievement.title}</h3>
               <p className={styles.achievementDetail}>{achievement.detail}</p>
             </div>
@@ -287,6 +293,9 @@ const GeometricAbstract = ({ data }) => {
           </div>
           <div className={styles.footerRight}>
             {meta?.email && <a href={`mailto:${meta.email}`}>{meta.email}</a>}
+            {meta?.links?.resume && (
+              <a href={meta.links.resume} target="_blank" rel="noopener noreferrer" download>Download Resume</a>
+            )}
           </div>
         </div>
         <div className={styles.footerBottom}>

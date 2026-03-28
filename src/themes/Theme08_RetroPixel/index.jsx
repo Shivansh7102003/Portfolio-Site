@@ -66,6 +66,9 @@ export default function Theme08_RetroPixel({ data }) {
               <a href={`mailto:${meta.email}`} className={styles.pixelBtn}>EMAIL</a>
               <a href={meta.links.github} target="_blank" rel="noreferrer" className={styles.pixelBtn}>GITHUB</a>
               <a href={meta.links.linkedin} target="_blank" rel="noreferrer" className={styles.pixelBtn}>LINKEDIN</a>
+              {meta.links.resume && (
+                <a href={meta.links.resume} target="_blank" rel="noreferrer" className={styles.pixelBtn} download>RESUME</a>
+              )}
             </div>
           </div>
         </div>
@@ -221,7 +224,7 @@ export default function Theme08_RetroPixel({ data }) {
           <div className={styles.achieveRow}>
             {achievements.map((a, idx) => (
               <div key={idx} className={styles.achieveItem}>
-                <div className={styles.achieveBadge}>{a.icon}</div>
+                <div className={styles.achieveBadge}>{a.icon === 'trophy' ? '🏆' : '📄'}</div>
                 <h3>{a.title}</h3>
                 <p>{a.detail}</p>
               </div>
@@ -235,6 +238,9 @@ export default function Theme08_RetroPixel({ data }) {
         <div className={styles.footerInner}>
           <p className={styles.footerName}>{meta.name} — LVL 99 DEVELOPER</p>
           <p className={styles.footerEmail}>{meta.email}</p>
+          {meta.links.resume && (
+            <a href={meta.links.resume} target="_blank" rel="noreferrer" className={styles.pixelBtn} download>DOWNLOAD RESUME</a>
+          )}
           <p className={styles.footerCredit}>PRESS START TO CONTINUE_</p>
         </div>
       </footer>

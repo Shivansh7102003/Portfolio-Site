@@ -1,5 +1,37 @@
+# Dependencies
 node_modules/
+
+# Build output
 dist/
+
+# Logs
 *.log
+npm-debug.log*
+
+# OS files
 .DS_Store
+Thumbs.db
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Vite cache
 .vite/
+
+# Planning docs (not for production)
+.planning/
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Misc
+context.md
+implementation.md
+progress.md
+6.jpg

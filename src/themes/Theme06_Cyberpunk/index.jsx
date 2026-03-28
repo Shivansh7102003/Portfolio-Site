@@ -39,6 +39,11 @@ export default function Theme06_Cyberpunk({ data }) {
               <a href={meta.links.linkedin} target="_blank" rel="noopener noreferrer" className={styles.neonBtnAlt}>
                 <span>LINKEDIN</span>
               </a>
+              {meta.links.resume && (
+                <a href={meta.links.resume} target="_blank" rel="noopener noreferrer" className={styles.neonBtn} download>
+                  <span>RESUME ↓</span>
+                </a>
+              )}
             </div>
           </div>
           <div className={styles.heroRight}>
@@ -205,7 +210,7 @@ export default function Theme06_Cyberpunk({ data }) {
         <div className={styles.achGrid}>
           {achievements.map((ach, i) => (
             <div key={i} className={styles.achCard}>
-              <div className={styles.achIcon}>{ach.icon}</div>
+              <div className={styles.achIcon}>{ach.icon === 'trophy' ? '🏆' : '📄'}</div>
               <h3>{ach.title}</h3>
               <p>{ach.detail}</p>
             </div>
@@ -220,6 +225,9 @@ export default function Theme06_Cyberpunk({ data }) {
             <a href={`mailto:${meta.email}`}>{meta.email}</a>
             <a href={meta.links.github} target="_blank" rel="noopener noreferrer">GITHUB</a>
             <a href={meta.links.linkedin} target="_blank" rel="noopener noreferrer">LINKEDIN</a>
+            {meta.links.resume && (
+              <a href={meta.links.resume} target="_blank" rel="noopener noreferrer" download>RESUME</a>
+            )}
           </div>
           <div className={styles.footerCopy}>© {new Date().getFullYear()} {meta.name} // ALL RIGHTS RESERVED</div>
         </div>

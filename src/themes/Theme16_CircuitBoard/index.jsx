@@ -21,6 +21,9 @@ export default function Theme16_CircuitBoard({ data }) {
             <a href={meta.links.github} className={styles.linkBtn}>[DAO] GitHub</a>
             <a href={meta.links.linkedin} className={styles.linkBtn}>[DAO] LinkedIn</a>
             <a href={`mailto:${meta.email}`} className={styles.linkBtn}>[DAO] Email</a>
+            {meta.links.resume && (
+              <a href={meta.links.resume} target="_blank" rel="noopener noreferrer" className={styles.linkBtn} download>[DAO] Resume</a>
+            )}
           </div>
         </div>
       </header>

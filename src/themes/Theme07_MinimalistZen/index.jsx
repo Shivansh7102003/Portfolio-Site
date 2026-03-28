@@ -51,6 +51,9 @@ export default function Theme07_MinimalistZen({ data }) {
               <a href={`mailto:${meta.email}`}>Email</a>
               <a href={meta.links.github} target="_blank" rel="noreferrer">GitHub</a>
               <a href={meta.links.linkedin} target="_blank" rel="noreferrer">LinkedIn</a>
+              {meta.links.resume && (
+                <a href={meta.links.resume} target="_blank" rel="noreferrer" download>Resume ↓</a>
+              )}
             </nav>
           </FadeIn>
         </div>
@@ -177,7 +180,7 @@ export default function Theme07_MinimalistZen({ data }) {
             {achievements.map((a, idx) => (
               <FadeIn key={idx} delay={idx * 100}>
                 <div className={styles.achieveCard}>
-                  <span className={styles.achieveIcon}>{a.icon}</span>
+                  <span className={styles.achieveIcon}>{a.icon === 'trophy' ? '🏆' : '📄'}</span>
                   <h3>{a.title}</h3>
                   <p>{a.detail}</p>
                 </div>
@@ -192,6 +195,9 @@ export default function Theme07_MinimalistZen({ data }) {
         <div className={styles.container}>
           <p>{meta.name}</p>
           <a href={`mailto:${meta.email}`}>{meta.email}</a>
+          {meta.links.resume && (
+            <a href={meta.links.resume} target="_blank" rel="noreferrer" download>Download Resume</a>
+          )}
         </div>
       </footer>
     </div>

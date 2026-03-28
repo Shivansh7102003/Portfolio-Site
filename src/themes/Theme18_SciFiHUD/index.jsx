@@ -46,6 +46,12 @@ export default function Theme18_SciFiHUD({ data }) {
               <span className={styles.linkIcon}>⬡</span>
               <span>CONTACT</span>
             </a>
+            {meta.links.resume && (
+              <a href={meta.links.resume} target="_blank" rel="noopener noreferrer" className={styles.linkBtn} download>
+                <span className={styles.linkIcon}>⬡</span>
+                <span>RESUME</span>
+              </a>
+            )}
           </div>
         </div>
       </header>
@@ -180,6 +186,12 @@ export default function Theme18_SciFiHUD({ data }) {
             <a href={meta.links.linkedin}>LINKEDIN</a>
             <span className={styles.footerDivider}>|</span>
             <a href={`mailto:${meta.email}`}>EMAIL</a>
+            {meta.links.resume && (
+              <>
+                <span className={styles.footerDivider}>|</span>
+                <a href={meta.links.resume} target="_blank" rel="noopener noreferrer" download>RESUME</a>
+              </>
+            )}
           </div>
           <p className={styles.copyright}>© {new Date().getFullYear()} {meta.name} // SYSTEM_READY</p>
         </div>
