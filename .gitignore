@@ -1,5 +1,5 @@
 # Dependencies
-node_modules/
+/node_modules/
 
 # Build output
 dist/
@@ -23,7 +23,7 @@ Thumbs.db
 .vite/
 
 # Planning docs (not for production)
-.planning/
+/.planning/
 
 # Environment variables
 .env
